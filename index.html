@@ -9,13 +9,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:title" content="AlShorokScan | مركز الشروق للأشعة والتحاليل">
+  <meta property="og:description" content="الأشعة المقطعية والعادية والسونار والدوبلر والتحاليل الطبية – بركة السبع، المنوفية.">
+  <meta property="og:image" content="https://alshorokscan.vercel.app/assets/alshorokscan-logo.jpg">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#home" aria-label="AlShorokScan الصفحة الرئيسية">
-      <span class="brand-mark">☀</span>
+      <img class="brand-logo" src="assets/site-logo.png" alt="شعار مركز الشروق AlShorokScan" width="56" height="56">
       <span><strong>مركز الشروق</strong><small>للأشعة والتحاليل</small></span>
     </a>
     <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
@@ -74,7 +80,7 @@
 
 <section class="feature-section" id="about">
   <div class="container feature-grid">
-    <div class="feature-image"><img src="assets/laser-film.png" alt="أفلام الأشعة الرقمية"></div>
+    <div class="feature-image"><img src="assets/digital-xray-poster.png" alt="أفلام الأشعة الرقمية على الليزر – مركز الشروق"></div>
     <div>
       <span class="eyebrow blue">عن مركز الشروق</span>
       <h2>اهتمام بالتفاصيل وراحة المريض</h2>
@@ -90,27 +96,28 @@
 
 <section class="gallery section" id="gallery">
   <div class="container">
-    <div class="section-heading"><span>من المركز وخدماتنا</span><h2>جولة بالصور</h2><p>استخدم السهمين للتنقل بين الصور، واضغط على أي صورة لمشاهدتها بحجم أكبر.</p></div>
+    <div class="section-heading"><span>من المركز وخدماتنا</span><h2>جولة بالصور</h2><p>اختر القسم، ثم استخدم السهمين للتنقل، واضغط على أي صورة لمشاهدتها بحجم أكبر.</p></div>
+    <div class="gallery-filters" role="tablist" aria-label="أقسام المعرض"><button type="button" class="chip active" data-filter="all">الكل</button><button type="button" class="chip" data-filter="center">عن المركز</button><button type="button" class="chip" data-filter="ct">الأشعة المقطعية</button><button type="button" class="chip" data-filter="xray">الأشعة العادية والبانوراما</button><button type="button" class="chip" data-filter="us">السونار والدوبلر</button><button type="button" class="chip" data-filter="heart">القلب</button></div>
     <div class="gallery-carousel" aria-label="معرض صور مركز الشروق">
       <button class="gallery-arrow gallery-prev" type="button" aria-label="الصورة السابقة">&#10094;</button>
-      <figure class="gallery-slide active"><img src="assets/storefront-original.jpg" alt="واجهة مركز الشروق"><figcaption>واجهة مركز الشروق للأشعة والتحاليل</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/reception-original.jpg" alt="استقبال المركز"><figcaption>استقبال المركز</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/panorama-teeth.jpg" alt="أشعة بانوراما الأسنان"><figcaption>أشعة بانوراما الأسنان</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/neck-xray.jpg" alt="الأشعة العادية على فقرات الرقبة"><figcaption>الأشعة العادية على فقرات الرقبة</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/echo-examination.jpg" alt="فحوصات القلب"><figcaption>فحوصات القلب</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/breast-ultrasound.jpg" alt="فحص بالموجات الصوتية"><figcaption>فحوصات الموجات الصوتية</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/ecg-examination.jpg" alt="رسم القلب"><figcaption>رسم القلب</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/portable-ultrasound.jpg" alt="جهاز السونار"><figcaption>جهاز السونار</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/breast-ultrasound-info.jpg" alt="معلومات عن فحوصات السونار"><figcaption>فحوصات السونار</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/ultrasound-services-poster.jpg" alt="خدمات السونار والدوبلر"><figcaption>خدمات السونار والدوبلر</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/center-services-poster.jpg" alt="خدمات مركز الشروق"><figcaption>خدمات مركز الشروق</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/digital-xray-poster.png" alt="الأشعة الرقمية"><figcaption>الأشعة الرقمية</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/center-overview-poster.png" alt="تعريف بمركز الشروق"><figcaption>مركز الشروق للأشعة والتحاليل</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/ct-services-poster.png" alt="خدمات الأشعة المقطعية"><figcaption>خدمات الأشعة المقطعية</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/new-services-overview.jpg" alt="مجموعة الفحوصات والخدمات المتاحة بالمركز"><figcaption>الفحوصات والخدمات المتاحة بالمركز</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/sinus-ct-info.jpg" alt="الأشعة المقطعية على الجيوب الأنفية"><figcaption>الأشعة المقطعية على الجيوب الأنفية</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/vascular-doppler.jpg" alt="دوبلر ملون على الشرايين والأوردة"><figcaption>دوبلر ملون على الشرايين والأوردة</figcaption></figure>
-      <figure class="gallery-slide"><img src="assets/alshorokscan-logo.jpg" alt="شعار مركز الشروق AlShorokScan"><figcaption>شعار مركز الشروق AlShorokScan</figcaption></figure>
+      <figure class="gallery-slide active" data-cat="center"><img src="assets/alshorokscan-logo.jpg" alt="شعار مركز الشروق AlShorokScan" loading="eager"><figcaption><span class="cap-tag">عن المركز</span><b>شعار مركز الشروق AlShorokScan</b><small>الشروق للأشعة والتحاليل والأشعة المقطعية</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="center"><img src="assets/storefront.jpg" alt="واجهة مركز الشروق للأشعة المقطعية" loading="eager"><figcaption><span class="cap-tag">عن المركز</span><b>واجهة مركز الشروق للأشعة المقطعية</b><small>د. سامح مصطفى عزب – دكتوراه واستشاري الأشعة بكلية الطب</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="center"><img src="assets/reception.jpg" alt="استقبال المركز" loading="lazy"><figcaption><span class="cap-tag">عن المركز</span><b>استقبال المركز</b><small>الشروق للأشعة والتحاليل – بركة السبع شرق، الشارع العمومي</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="center"><img src="assets/center-overview-poster.png" alt="الشروق للأشعة والتحاليل والأشعة المقطعية – بركة السبع" loading="lazy"><figcaption><span class="cap-tag">عن المركز</span><b>الشروق للأشعة والتحاليل والأشعة المقطعية – بركة السبع</b><small>كل اللي إنت محتاجه في مكان واحد</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="center"><img src="assets/center-services-poster.jpg" alt="قسم الخدمات بمركز الشروق" loading="lazy"><figcaption><span class="cap-tag">عن المركز</span><b>قسم الخدمات بمركز الشروق</b><small>الأشعة المقطعية والعادية وبانوراما الأسنان والسونار والتحاليل</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="center"><img src="assets/new-services-overview.jpg" alt="أقسام المركز" loading="lazy"><figcaption><span class="cap-tag">عن المركز</span><b>أقسام المركز</b><small>أشعة – مقطعية – إيكو – سونار – رسم قلب – بانوراما</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="ct"><img src="assets/ct-services-poster.png" alt="الأشعة المقطعية" loading="lazy"><figcaption><span class="cap-tag">الأشعة المقطعية</span><b>الأشعة المقطعية</b><small>دقة في التشخيص.. لصحة أفضل</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="ct"><img src="assets/sinus-ct-info.jpg" alt="أهمية الأشعة المقطعية على الجيوب الأنفية" loading="lazy"><figcaption><span class="cap-tag">الأشعة المقطعية</span><b>أهمية الأشعة المقطعية على الجيوب الأنفية</b><small>تشخيص التهاب الجيوب واللحميات واكتشاف الأورام</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="xray"><img src="assets/digital-xray-poster.png" alt="أفلام الأشعة الرقمية على الليزر" loading="lazy"><figcaption><span class="cap-tag">الأشعة العادية والبانوراما</span><b>أفلام الأشعة الرقمية على الليزر</b><small>دقة أعلى في التشخيص وثقة أكبر للطبيب</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="xray"><img src="assets/neck-xray.jpg" alt="أشعة عادية على فقرات الرقبة" loading="lazy"><figcaption><span class="cap-tag">الأشعة العادية والبانوراما</span><b>أشعة عادية على فقرات الرقبة</b><small>الفقرات العنقية – وضع أمامي وجانبي</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="xray"><img src="assets/panorama-teeth.jpg" alt="أشعة البانوراما" loading="lazy"><figcaption><span class="cap-tag">الأشعة العادية والبانوراما</span><b>أشعة البانوراما</b><small>تصوير بانوراما الأسنان</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="us"><img src="assets/ultrasound-services-poster.jpg" alt="سونار – موجات صوتية – دوبلر ملون" loading="lazy"><figcaption><span class="cap-tag">السونار والدوبلر</span><b>سونار – موجات صوتية – دوبلر ملون</b><small>متابعة الحمل وفحوصات الرجال والأطفال والمفاصل والبطن والحوض</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="us"><img src="assets/breast-ultrasound-info.jpg" alt="سونار على الثدي" loading="lazy"><figcaption><span class="cap-tag">السونار والدوبلر</span><b>سونار على الثدي</b><small>للكشف المبكر وفحص الثدي</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="us"><img src="assets/breast-ultrasound.jpg" alt="سونار على الخصيتين" loading="lazy"><figcaption><span class="cap-tag">السونار والدوبلر</span><b>سونار على الخصيتين</b><small>فحص بالموجات الصوتية</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="us"><img src="assets/portable-ultrasound.jpg" alt="السونار المهبلي" loading="lazy"><figcaption><span class="cap-tag">السونار والدوبلر</span><b>السونار المهبلي</b><small>بركة السبع شرق – الشارع العمومي، أعلى ستوديو وحيد فريد</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="us"><img src="assets/vascular-doppler.jpg" alt="دوبلر ملون على الشرايين والأوردة" loading="lazy"><figcaption><span class="cap-tag">السونار والدوبلر</span><b>دوبلر ملون على الشرايين والأوردة</b><small>فحص انسداد الشرايين</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="heart"><img src="assets/echo-examination.jpg" alt="استخدامات أشعة الـ ECHO" loading="lazy"><figcaption><span class="cap-tag">القلب</span><b>استخدامات أشعة الـ ECHO</b><small>إيكو على القلب</small></figcaption></figure>
+      <figure class="gallery-slide" data-cat="heart"><img src="assets/ecg-examination.jpg" alt="رسم قلب" loading="lazy"><figcaption><span class="cap-tag">القلب</span><b>رسم قلب</b><small>عيادات الشروق التخصصية – 048 / 2994118</small></figcaption></figure>
       <button class="gallery-arrow gallery-next" type="button" aria-label="الصورة التالية">&#10095;</button>
     </div>
     <div class="gallery-counter" aria-live="polite"><span id="gallery-current">1</span> / <span id="gallery-total">18</span></div>
@@ -142,7 +149,16 @@
 </main>
 
 <a class="floating-whatsapp" href="https://wa.me/201092094265" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">واتساب</a>
-<footer><div class="container footer-wrap"><a class="brand footer-brand" href="#home"><span class="brand-mark">☀</span><span><strong>AlShorokScan</strong><small>مركز الشروق للأشعة والتحاليل</small></span></a><div class="visitor-count"><span>عدد زوار الموقع</span><img src="https://hits.sh/alshorokscan.vercel.app.svg?style=flat-square&label=زوار%20الموقع" alt="عداد زوار الموقع" loading="lazy"></div><p>© <span id="year"></span> مركز الشروق – جميع الحقوق محفوظة</p><div class="footer-links"><a href="https://www.facebook.com/share/1CMT7NWYUA/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/201092094265" target="_blank" rel="noopener">WhatsApp</a><a href="#home">العودة للأعلى ↑</a></div></div></footer>
+<footer>
+  <div class="container footer-main">
+    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/site-logo.png" alt="شعار مركز الشروق AlShorokScan" width="56" height="56"><span><strong>AlShorokScan</strong><small>مركز الشروق للأشعة والتحاليل</small></span></a>
+    <div class="footer-links"><a href="https://www.facebook.com/share/1CMT7NWYUA/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/201092094265" target="_blank" rel="noopener">WhatsApp</a><a href="#home">العودة للأعلى ↑</a></div>
+  </div>
+  <div class="container footer-bottom">
+    <div class="visitor-count" aria-label="عداد زوار الموقع"><span class="visitor-icon" aria-hidden="true">👁</span><span class="visitor-label">عدد زوار الموقع</span><img src="https://hits.sh/alshorokscan.vercel.app.svg?style=for-the-badge&label=Visitors&color=ffcf22&labelColor=0b64a9" alt="عداد زوار الموقع" loading="lazy" height="28"></div>
+    <p>© <span id="year"></span> مركز الشروق – جميع الحقوق محفوظة</p>
+  </div>
+</footer>
 <div class="image-lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة بحجم كبير"><button type="button" class="lightbox-close" aria-label="إغلاق">×</button><img src="" alt=""></div>
 <script src="script.js"></script>
 </body>
